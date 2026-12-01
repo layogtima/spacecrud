@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SpaceCRUD: wrist-synth for all ages!</title>
+<meta name="description" content="Record your voice, your dog, the rain. Mix them all up. Make music. SpaceCRUD is an open-source wrist-synth you can play right here in your browser.">
+<link rel="canonical" href="https://spacecrud.layogtima.com/">
+<meta name="author" content="@layogtima"><meta name="application-name" content="SpaceCRUD"><meta name="theme-color" content="#f1f7fe"><meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SpaceCRUD"><meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SpaceCRUD"><meta property="og:url" content="https://spacecrud.layogtima.com/"><meta property="og:locale" content="en"><meta property="og:title" content="SpaceCRUD: wrist-synth for all ages!"><meta property="og:description" content="Record your voice, your dog, the rain. Mix them all up. Make music.">
+<meta property="og:image" content="https://spacecrud.layogtima.com/img/card.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Colourful pixel rocks, each one a sound, beside a watch showing pink dunes under a ringed planet.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SpaceCRUD: wrist-synth for all ages!"><meta name="twitter:description" content="Record your voice, your dog, the rain. Mix them all up. Make music."><meta name="twitter:image" content="https://spacecrud.layogtima.com/img/card.png"><meta name="twitter:image:alt" content="Colourful pixel rocks, each one a sound, beside a watch showing pink dunes under a ringed planet.">
+<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="icon" href="img/icon.png" sizes="64x64" type="image/png"><link rel="apple-touch-icon" href="img/icon-180.png"><link rel="manifest" href="app.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SpaceCRUD","url":"https://spacecrud.layogtima.com/","image":"https://spacecrud.layogtima.com/img/card.png","description":"Record your voice, your dog, the rain. Mix them all up. Make music.","applicationCategory":"MusicApplication","operatingSystem":"Any","isAccessibleForFree":true,"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@type":"Person","name":"@layogtima"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="preload" href="fonts/spacecrud.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="palette.css"><link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-at="playground">
+<svg hidden><defs><symbol id="i-ground" viewBox="0 0 12 12"><path d="M4 1h4v1h-4zM2 2h3v1h-3zM7 2h3v1h-3zM1 3h2v1h-2zM5 3h2v1h-2zM9 3h2v1h-2zM1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h2v1h-2zM4 5h4v1h-4zM10 5h2v1h-2zM1 6h2v1h-2zM5 6h2v1h-2zM10 6h2v1h-2zM1 7h2v1h-2zM9 7h2v1h-2zM2 8h3v1h-3zM7 8h3v1h-3zM4 9h4v1h-4zM1 11h10v1h-10z"/></symbol><symbol id="i-watch" viewBox="0 0 12 12"><path d="M3 0h6v1h-6zM3 1h6v1h-6zM1 2h10v1h-10zM1 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM4 4h2v1h-2zM10 4h1v1h-1zM1 5h1v1h-1zM4 5h4v1h-4zM10 5h2v1h-2zM1 6h1v1h-1zM4 6h2v1h-2zM10 6h2v1h-2zM1 7h1v1h-1zM10 7h1v1h-1zM1 8h10v1h-10zM3 9h6v1h-6zM3 10h6v1h-6z"/></symbol><symbol id="i-inside" viewBox="0 0 12 12"><path d="M1 1h4v1h-4zM7 1h4v1h-4zM1 2h1v1h-1zM4 2h4v1h-4zM10 2h1v1h-1zM1 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM4 4h4v1h-4zM10 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM5 6h2v1h-2zM8 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM1 8h1v1h-1zM4 8h4v1h-4zM10 8h1v1h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h10v1h-10z"/></symbol><symbol id="i-make" viewBox="0 0 12 12"><path d="M3 0h4v1h-4zM2 1h2v1h-2zM6 1h2v1h-2zM2 2h2v1h-2zM6 2h2v1h-2zM2 3h2v1h-2zM6 3h2v1h-2zM3 4h4v1h-4zM4 5h2v1h-2zM4 6h2v1h-2zM4 7h2v1h-2zM4 8h2v1h-2zM4 9h2v1h-2zM4 10h2v1h-2zM4 11h2v1h-2z"/></symbol><symbol id="i-about" viewBox="0 0 12 12"><path d="M1 1h2v1h-2zM9 1h2v1h-2zM0 2h4v1h-4zM8 2h4v1h-4zM0 3h4v1h-4zM8 3h4v1h-4zM1 4h2v1h-2zM9 4h2v1h-2zM4 6h4v1h-4zM3 7h6v1h-6zM3 8h6v1h-6zM4 9h4v1h-4z"/></symbol></defs></svg>
+<canvas id="ground" aria-hidden="true"></canvas>
+<div id="tags" role="group" aria-label="things on the playground"></div>
+
+<header class="name"><h1><a href="#playground">spacecrud</a></h1><p class="ages">wrist-synth for all ages!</p><p class="pitch">record your voice, <br>your dog, the rain. <br>mix them all up. <br>make music.</p></header>
+
+<div class="bench">
+  <div class="watch" id="watch">
+    <div class="strap" aria-hidden="true"></div>
+    <div class="case">
+      <div class="glassbox">
+        <img src="img/tour.gif" alt="the SpaceCRUD watch playing" width="410" height="502" id="film">
+        <canvas id="glass" width="205" height="251" tabindex="0" role="application" aria-label="the watch. drag to play. arrow keys tilt, r records, n is next."></canvas>
+      </div>
+      <button class="side a" id="sBoot" tabindex="-1" aria-hidden="true"><span>record/<br>volume</span></button><button class="side b" id="sPwr" tabindex="-1" aria-hidden="true"><span>mod/<br>power</span></button>
+    </div>
+    <div class="strap low" aria-hidden="true"></div>
+    <button id="peek" aria-label="open the synth"></button>
+  </div>
+  <div class="watchdeck live-only" id="watchdeck">
+    <div class="seg" role="group" aria-label="world"><button data-scene="0" aria-label="drift" data-t="drift" aria-pressed="true" data-i="drift"></button><button data-scene="1" aria-label="grain" data-t="grain" aria-pressed="false" data-i="grain"></button><button data-scene="2" aria-label="mangle" data-t="mangle" aria-pressed="false" data-i="mangle"></button><button data-scene="3" aria-label="scrap" data-t="scrap" aria-pressed="false" data-i="scrap"></button></div>
+    <div class="row"><button class="do" id="bMotion" data-t="lean" aria-label="lean the phone" data-i="lean" hidden></button><div class="pad" id="pad" data-t="tilt" aria-hidden="true"><i></i></div><button class="do" id="bShake" data-t="shake" aria-label="shake" data-i="shake"></button><button class="rec" id="bBoot" data-t="record" aria-label="record"><i></i></button><button class="do" id="bPwr" data-t="mod" aria-label="mod: next world" data-i="next"></button><button class="do" id="bSound" data-t="start" aria-label="synth: start or stop" data-i="play" aria-pressed="false"></button><div class="volbox"><button class="do bVol" data-t="volume" aria-label="volume" aria-expanded="false" data-i="loud"></button><div class="volpop" hidden><input type="range" class="vol" min="0" max="1" step=".01" value=".8" aria-label="volume"></div></div></div>
+  </div>
+</div>
+
+<ol class="steps live-only" aria-label="things to try"><li data-step="poke" data-i="finger">tap a sound</li><li data-step="band" data-i="band">push two together</li><li data-step="feed" data-i="watch">put one on the synth</li><li data-step="keep" data-i="ear">catch your own</li></ol>
+
+<p id="says" class="sr" role="status"></p><div id="sign" aria-hidden="true"></div>
+<div class="tools live-only" role="group" aria-label="hands">
+  <button class="do" data-tool="poke" data-t="play" aria-label="play" data-i="finger" aria-pressed="true"></button><button class="do" data-tool="wreck" data-t="split" aria-label="split" data-i="hammer" aria-pressed="false"></button><button class="do" data-tool="lose" data-t="drop" aria-label="drop" data-i="hole" aria-pressed="false"></button>
+  <button id="catch" data-t="listen" aria-label="listen" data-i="ear"><canvas id="heard" width="118" height="20" aria-hidden="true"></canvas><span data-i="finger" aria-hidden="true"></span></button>
+  <button class="do" id="bag" data-t="more" aria-label="more sounds from the bag" data-i="bag"></button>
+  <div class="volbox"><button class="do bVol" data-t="volume" aria-label="volume" aria-expanded="false" data-i="loud"></button><div class="volpop" hidden><input type="range" class="vol" min="0" max="1" step=".01" value=".8" aria-label="volume"></div></div>
+  <button class="do" id="deaf" data-t="stop" aria-label="ears off" data-i="deaf" hidden></button>
+</div>
+<div id="ghost" aria-hidden="true" data-i="finger"></div>
+
+<nav class="nav" aria-label="main"><a href="#playground"><svg aria-hidden="true"><use href="#i-ground"/></svg><span>playground</span></a><a href="#watch" class=w><svg aria-hidden="true"><use href="#i-watch"/></svg><span>synth</span></a><a href="#inside"><svg aria-hidden="true"><use href="#i-inside"/></svg><span>inside</span></a><a href="#make"><svg aria-hidden="true"><use href="#i-make"/></svg><span>make</span></a><a href="#about"><svg aria-hidden="true"><use href="#i-about"/></svg><span>about</span></a></nav>
+
+<section id="theatre" aria-label="film" inert><div class="frame"><video id="real" playsinline preload="none" poster="img/real.jpg" width="720" height="1280" src="img/real.mp4" aria-label="the real watch: recording a voice, mangling it, and turning it into patches. spoken, with captions in the picture."></video><div class="bar"><button id="vPlay" data-i="play" data-t="play" aria-label="play"></button><input type="range" id="vAt" min="0" max="1" step="any" value="0" aria-label="where in the film"><button id="vShut" data-i="cross" data-t="close" aria-label="close"></button></div></div></section>
+
+<section class="drawer" id="inside" aria-label="inside"><button class="shut" aria-label="close"><i></i></button>
+<h2 class="sr">inside</h2>
+<div class="tabs" role="tablist" aria-label="inside"><button role="tab" id="t-worlds" data-t="worlds" aria-controls="p-worlds" aria-label="worlds" aria-selected="true" data-i="drift"></button><button role="tab" id="t-faces" data-t="faces" aria-controls="p-faces" aria-label="faces" aria-selected="false" data-i="faces" tabindex=-1></button><button role="tab" id="t-sound" data-t="sound" aria-controls="p-sound" aria-label="sound" aria-selected="false" data-i="sound" tabindex=-1></button><button role="tab" id="t-tricks" data-t="tricks" aria-controls="p-tricks" aria-label="tricks" aria-selected="false" data-i="tricks" tabindex=-1></button><button role="tab" id="t-brain" data-t="brains" aria-controls="p-brain" aria-label="brains" aria-selected="false" data-i="brain" tabindex=-1></button><button role="tab" id="t-screen" data-t="screen" aria-controls="p-screen" aria-label="screen" aria-selected="false" data-i="paint" tabindex=-1></button><button role="tab" id="t-words" data-t="words" aria-controls="p-words" aria-label="words" aria-selected="false" data-i="words" tabindex=-1></button></div>
+<div class="tab" id="p-worlds" role="tabpanel" aria-labelledby="t-worlds"><div class="worlds"><button data-show="drift" aria-label="play drift"><img loading="lazy" src="img/drift.gif" width="410" height="502" alt=""><b>drift</b></button><button data-show="grain" aria-label="play grain"><img loading="lazy" src="img/grain.gif" width="410" height="502" alt=""><b>grain</b></button><button data-show="mangle" aria-label="play mangle"><img loading="lazy" src="img/mangle.gif" width="410" height="502" alt=""><b>mangle</b></button><button data-show="scrap" aria-label="play scrap"><img loading="lazy" src="img/scrap.gif" width="410" height="502" alt=""><b>scrap</b></button></div>
+<ul class="gest"><li><span data-i="boot" data-t="top button"></span><i></i><span data-i="rec" data-t="record"></span><b class="sr">tap the top button: record, up to 60 seconds</b></li><li><span data-i="boot" data-t="top, hold"></span><span data-i="updown" data-t="slide"></span><i></i><span data-i="loud" data-t="volume"></span><b class="sr">hold the top button and slide: volume</b></li><li><span data-i="pwr" data-t="bottom button"></span><i></i><span data-i="next" data-t="mod"></span><b class="sr">tap the other button: next world</b></li><li><span data-i="leanx" data-t="lean"></span><i></i><span data-i="pitch" data-t="pitch"></span><b class="sr">lean sideways: higher or lower</b></li><li><span data-i="leany" data-t="tip"></span><i></i><span data-i="filter" data-t="muffle"></span><b class="sr">lean forward or back: muffled or thin</b></li><li><span data-i="shake" data-t="shake"></span><i></i><span data-i="dice" data-t="surprise"></span><b class="sr">shake: surprise</b></li></ul></div>
+<div class="tab" id="p-faces" role="tabpanel" aria-labelledby="t-faces"><div class="grid"><button data-show="title" data-t="hello" aria-label="hello"><img loading="lazy" src="img/title.png" width="410" height="502" alt=""></button><button data-show="drift" data-t="drift" aria-label="drift"><img loading="lazy" src="img/drift.png" width="410" height="502" alt=""></button><button data-show="grain" data-t="grain" aria-label="grain"><img loading="lazy" src="img/grain.png" width="410" height="502" alt=""></button><button data-show="notape" data-t="no tape" aria-label="no tape"><img loading="lazy" src="img/notape.png" width="410" height="502" alt=""></button><button data-show="mangle" data-t="mangle" aria-label="mangle"><img loading="lazy" src="img/mangle.png" width="410" height="502" alt=""></button><button data-show="raw" data-t="raw tape" aria-label="raw tape"><img loading="lazy" src="img/raw.png" width="410" height="502" alt=""></button><button data-show="scrap" data-t="rhythm" aria-label="scrap, rhythm"><img loading="lazy" src="img/scrap.png" width="410" height="502" alt=""></button><button data-show="texture" data-t="texture" aria-label="scrap, texture"><img loading="lazy" src="img/texture.png" width="410" height="502" alt=""></button><button data-show="record" data-t="record" aria-label="recording"><img loading="lazy" src="img/record.png" width="410" height="502" alt=""></button><button data-show="weaving" data-t="weaving" aria-label="weaving"><img loading="lazy" src="img/weaving.png" width="410" height="502" alt=""></button><button data-show="volume" data-t="volume" aria-label="volume"><img loading="lazy" src="img/volume.png" width="410" height="502" alt=""></button><button data-show="hint" data-t="hint" aria-label="hint"><img loading="lazy" src="img/hint.png" width="410" height="502" alt=""></button></div></div>
+<div class="tab" id="p-sound" role="tabpanel" aria-labelledby="t-sound"><div class="trick live-only"><canvas id="cDots" width="400" height="150" aria-hidden="true"></canvas><label aria-label="how many numbers"><span data-i="numbers" data-t="numbers"></span><input type="range" id="xDots" min="0" max="1" step=".01" value=".25"></label><output id="oDots"></output></div>
+<ol class="chain"><li data-i="ear" data-t="hear"><b class="sr">two microphones</b></li><li data-i="numbers" data-t="count"><small>ES7210</small></li><li class="hot" data-i="brain" data-t="play"><small>ESP32-S3</small></li><li data-i="numbers" data-t="uncount"><small>ES8311</small></li><li data-i="loud" data-t="say"><b class="sr">speaker</b></li></ol><p class="fine mid">32,000 numbers a second</p></div>
+<div class="tab" id="p-tricks" role="tabpanel" aria-labelledby="t-tricks"><div class="live-only"><div class="trick"><h3>wavetable</h3><canvas id="cWave" width="400" height="120" aria-hidden="true"></canvas><label aria-label="shape"><span data-i="sound" data-t="shape"></span><input type="range" id="xWave" min="0" max="1" step=".005" value=".1"></label></div><div class="trick"><h3>grains</h3><canvas id="cGrain" width="400" height="120" aria-hidden="true"></canvas><label aria-label="where"><span data-i="leanx" data-t="where"></span><input type="range" id="xPos" min="0" max="1" step=".01" value=".4"></label><label aria-label="how many"><span data-i="grain" data-t="more"></span><input type="range" id="xDens" min="0" max="1" step=".01" value=".6"></label></div><div class="trick"><h3>crush</h3><canvas id="cMangle" width="400" height="120" aria-hidden="true"></canvas><label aria-label="crush"><span data-i="mangle" data-t="crush"></span><input type="range" id="xCrush" min="0" max="1" step=".01" value=".5"></label><label aria-label="drive"><span data-i="loud" data-t="drive"></span><input type="range" id="xDrive" min="0" max="1" step=".01" value=".2"></label></div></div></div>
+<div class="tab" id="p-brain" role="tabpanel" aria-labelledby="t-brain"><div class="lanes"><div><span data-i="pitch" data-t="sound"></span><canvas id="cLane0" width="300" height="24" role="img" aria-label="one brain makes sound every 2 milliseconds and is busy for 0.1 to 0.7 of them"></canvas><small>2 ms</small></div><div><span data-i="brush" data-t="picture"></span><canvas id="cLane1" width="300" height="24" role="img" aria-label="the other paints about 30 pictures a second"></canvas><small>33 ms</small></div></div>
+<ul class="parts"><li><span data-i="brain" data-t="brain"></span><b>ESP32-S3</b><span class="sr">both brains</span></li><li><span data-i="film" data-t="screen"></span><b>CO5300</b><span class="sr">screen</span></li><li><span data-i="finger" data-t="touch"></span><b>FT3168</b><span class="sr">touch</span></li><li><span data-i="leanx" data-t="tilt"></span><b>QMI8658</b><span class="sr">which way is down</span></li><li><span data-i="ear" data-t="ears"></span><b>ES7210</b><span class="sr">microphones</span></li><li><span data-i="loud" data-t="voice"></span><b>ES8311 + NS4150B</b><span class="sr">speaker</span></li><li><span data-i="bag" data-t="memory"></span><b>8 MB PSRAM</b><span class="sr">keeps your sound until it is switched off</span></li></ul></div>
+<div class="tab" id="p-screen" role="tabpanel" aria-labelledby="t-screen"><div class="swatches" id="swatches" role="img" aria-label="the 24 colours"></div><div class="live-only"><canvas id="cKit" width="100" height="60" aria-hidden="true"></canvas><label aria-label="wiggle"><span data-i="finger" data-t="wiggle"></span><input type="range" id="xKit" min="0" max="1" step=".01" value=".15"></label><div class="kit" role="group" aria-label="parts of a screen"><button data-part="2" data-t="knob" aria-label="knob" aria-pressed="true"><canvas width="100" height="60"></canvas></button><button data-part="0" data-t="plate" aria-label="plate" aria-pressed="false"><canvas width="100" height="60"></canvas></button><button data-part="1" data-t="meter" aria-label="meter" aria-pressed="false"><canvas width="100" height="60"></canvas></button><button data-part="3" data-t="scope" aria-label="scope" aria-pressed="false"><canvas width="100" height="60"></canvas></button><button data-part="4" data-t="iris" aria-label="iris" aria-pressed="false"><canvas width="100" height="60"></canvas></button><button data-part="5" data-t="dither" aria-label="dither" aria-pressed="false"><canvas width="100" height="60"></canvas></button><button data-part="6" data-t="type" aria-label="type" aria-pressed="false"><canvas width="100" height="60"></canvas></button></div></div></div>
+<div class="tab" id="p-words" role="tabpanel" aria-labelledby="t-words"><dl class="pairs"><div><dt>sample</dt><dd>one number from the wiggle</dd></div><div><dt>wavetable</dt><dd>a wiggle you can change</dd></div><div><dt>voice</dt><dd>one note, singing</dd></div><div><dt>grain</dt><dd>a crumb of sound</dd></div><div><dt>filter</dt><dd>hides high or low sounds</dd></div><div><dt>bit crush</dt><dd>rounding until it is crunchy</dd></div><div><dt>drive</dt><dd>too loud, on purpose</dd></div><div><dt>limiter</dt><dd>ducks before it is too loud</dd></div><div><dt>i2s</dt><dd>wire for sound</dd></div><div><dt>i2c</dt><dd>wire for settings</dd></div><div><dt>qspi</dt><dd>wire for pictures</dd></div><div><dt>psram</dt><dd>keeps your sound till you switch off</dd></div></dl></div>
+</section>
+
+<section class="drawer doc" id="make" aria-label="make one"><button class="shut" aria-label="close"><i></i></button>
+<h2>Make one</h2>
+<div class="board"><img src="img/title.png" width="410" height="502" alt="SpaceCRUD's start screen"><div><p class="tested"><span data-i="tick"></span>Tested device</p><p class="what">Waveshare ESP32-S3-Touch-AMOLED-2.06</p><p><a href="https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06" rel="noopener">Board documentation <span data-i="out"></span></a></p><ul class="chips"><li>ESP32-S3R8</li><li>8 MB PSRAM</li><li>32 MB flash</li><li>410 x 502</li><li>USB-C</li></ul></div></div>
+<p class="note">Other boards have different pins and screens. It won't run on them without changes.</p>
+<ol class="toc"><li><a href="#m1">Install the tools</a></li><li><a href="#m2">Get the code</a></li><li><a href="#m3">Plug it in</a></li><li><a href="#m4">Back up the factory software</a></li><li><a href="#m5">Flash SpaceCRUD</a></li><li><a href="#m6">Check it</a></li><li><a href="#m7">Put it back</a></li><li><a href="#m8">If something goes wrong</a></li></ol>
+
+<h3 id="m1"><i>1</i>Install the tools</h3>
+<p>You need Python 3.10 or newer, <a href="https://platformio.org/install/cli" rel="noopener">PlatformIO</a> (builds and flashes) and <a href="https://docs.espressif.com/projects/esptool/en/latest/esp32s3/" rel="noopener">esptool</a> 5 (makes the backup).</p>
+<div class="os" role="group" aria-label="your computer"><button data-os="mac" aria-pressed="true">macOS</button><button data-os="linux" aria-pressed="false">Linux</button><button data-os="win" aria-pressed="false">Windows</button></div>
+<div data-for="mac"><div class="cmd"><pre><code>brew install platformio pipx<br>pipx install esptool</code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div></div>
+<div data-for="linux" hidden><div class="cmd"><pre><code>pipx install platformio<br>pipx install esptool</code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div><p>Let your user talk to USB serial, then log out and in:</p><div class="cmd"><pre><code>sudo usermod -a -G dialout $USER</code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div></div>
+<div data-for="win" hidden><div class="cmd"><pre><code>pip install -U platformio esptool</code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div></div>
+
+<h3 id="m2"><i>2</i>Get the code</h3>
+<div id="clone" hidden><div class="cmd"><pre><code><span data-clone></span></code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div></div><p id="noclone">The code's link lands here soon.</p>
+<p>Open a terminal in its folder. Every command below runs from there.</p>
+
+<h3 id="m3"><i>3</i>Plug it in</h3>
+<p>Use a USB-C cable that carries data, not a charge-only one. Switch the watch on (tap the bottom button, <b>mod/power</b>; the board calls it PWR), then find its port:</p>
+<div class="cmd"><pre><code>pio device list</code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div>
+<table><tr><th>Computer</th><th>The port looks like</th></tr><tr><td>macOS</td><td><code>/dev/cu.usbmodem1101</code></td></tr><tr><td>Linux</td><td><code>/dev/ttyACM0</code></td></tr><tr><td>Windows</td><td><code>COM3</code></td></tr></table>
+<p>Type yours here and it goes into the commands below:</p>
+<p><input id="port" value="PORT" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="your port"></p>
+
+<h3 id="m4"><i>4</i>Back up the factory software</h3>
+<p>Do this once, before the first flash. It copies all 32 MB, so it takes a few minutes.</p>
+<div class="cmd"><pre><code>esptool --chip esp32s3 --port <var>PORT</var> read-flash 0 0x2000000 stock.bin</code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div>
+<p class="note warn">Keep <code>stock.bin</code> to yourself. It can hold your Wi-Fi password.</p>
+
+<h3 id="m5"><i>5</i>Flash SpaceCRUD</h3>
+<div class="cmd"><pre><code>pio run -t upload --upload-port <var>PORT</var></code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div>
+<p>The first run downloads the ESP32 toolchain, which is big. It worked when the last line says <code>[SUCCESS]</code>. Flashing again erases any recording on the watch.</p>
+
+<h3 id="m6"><i>6</i>Check it</h3>
+<ul class="checks"><li>The watch restarts by itself. If it doesn't, hold mod/power for 6 seconds to switch off, then tap it.</li><li>You see <b>SPACECRUD</b> for three seconds, then the dunes, and you hear it.</li><li>Tap the top button, <b>record/volume</b> (the board calls it BOOT), make a noise, tap again. The recording now plays in Grain, Mangle and Scrap.</li></ul>
+<p><a href="#film">Watch the real one do it <span data-i="film"></span></a></p>
+
+<h3 id="m7"><i>7</i>Put it back</h3>
+<p>Write your backup from step 4:</p>
+<div class="cmd"><pre><code>esptool --chip esp32s3 --port <var>PORT</var> write-flash --flash-mode keep --flash-freq keep --flash-size keep 0x0 stock.bin</code></pre><button class="copy" data-i="copy" aria-label="copy"></button></div>
+<p>No backup? Waveshare publishes a <a href="https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/Instructions-For-Use" rel="noopener">factory image and steps</a>.</p>
+
+<h3 id="m8"><i>8</i>If something goes wrong</h3>
+<table><tr><th>What you see</th><th>What to do</th></tr>
+<tr><td>No port, or "waiting for power-on"</td><td>Hold record/volume (BOOT), plug the cable in, let go. Flash. Then switch the watch off and on.</td></tr>
+<tr><td>Black screen after flashing</td><td>Hold mod/power (PWR) for 6 seconds, then tap it. It doesn't leave download mode by itself.</td></tr>
+<tr><td><code>Permission denied</code> (Linux)</td><td>Do the <code>dialout</code> line in step 1, then log out and in.</td></tr>
+<tr><td><code>port is busy</code></td><td>Close other serial monitors, including Arduino's.</td></tr>
+<tr><td><code>No such command 'read-flash'</code></td><td>Your esptool is older than 5. Update it, or write <code>read_flash</code>.</td></tr>
+<tr><td>Anything else</td><td><a href="https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/FAQ" rel="noopener">Waveshare's FAQ</a></td></tr></table>
+</section>
+
+<section class="drawer" id="about" aria-label="about"><button class="shut" aria-label="close"><i></i></button>
+<h2 class="sr">about</h2>
+<p class="big">Programmed by <a id="by">@layogtima</a></p>
+<p class="big">Co-designed and playtested by</p>
+<ul id="people"></ul><p class="soon" id="soon">the Synthfarm 2026 batch</p>
+<ul class="thanks">
+<li>Made at <a href="https://synthfarm.in/" rel="noopener">Synthfarm</a> 2026. The sounds on the playground were recorded there.</li>
+<li>Open source, GPL-3.0. <a data-source hidden>The code</a></li>
+<li>The demo here runs the real watch's code. The playground is just for this page.</li>
+<li>Scrap's idea is inspired by the <a href="https://www.fieldtone.uk/products/weaver-modular" rel="noopener">Fieldtone Weaver</a>.</li>
+<li>Thanks: <a href="https://www.waveshare.com/" rel="noopener">Waveshare</a>, <a href="https://github.com/espressif/arduino-esp32" rel="noopener">Arduino-ESP32</a>, <a href="https://github.com/espressif/esp-idf" rel="noopener">ESP-IDF</a>, <a href="https://github.com/moononournation/Arduino_GFX" rel="noopener">Arduino_GFX</a>, <a href="https://github.com/espressif/esp-bsp" rel="noopener">Espressif</a> (Apache-2.0), <a href="https://www.brailleinstitute.org/freefont/" rel="noopener">Atkinson Hyperlegible</a> (OFL).</li>
+<li>No cookies, no tracking. What your mic hears stays on this page.</li>
+</ul>
+</section>
+<noscript><style>.live-only,#peek{display:none!important}</style></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>

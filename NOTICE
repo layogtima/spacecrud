@@ -1,0 +1,15 @@
+SpaceCRUD
+Copyright (C) 2026 Absurd Industries and contributors
+Licensed under the GNU General Public License, version 3 (see LICENSE).
+
+Third-party parts:
+
+- src/board/codec.cpp contains register sequences adapted from Espressif's esp-bsp components es8311 and es7210,
+  Copyright 2015-2026 Espressif Systems (Shanghai) CO LTD, Apache License 2.0
+  (https://www.apache.org/licenses/LICENSE-2.0). Reduced to this board's one configuration.
+- Arduino core for ESP32 and ESP-IDF, by Espressif and contributors, are downloaded at build time under their own
+  licences, as is GFX Library for Arduino by moononournation (BSD License, Copyright 2012 Adafruit Industries).
+- site/fonts/atkinson-*.woff2: Atkinson Hyperlegible, Copyright 2020 Braille Institute of America, Inc., SIL Open Font
+  License 1.1 (site/fonts/OFL-atkinson.txt). Subset and converted to WOFF2.
+
+Not included: Waveshare's documentation. Names of products and companies belong to their owners.

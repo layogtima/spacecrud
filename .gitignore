@@ -1,0 +1,19 @@
+# Builds and test output
+.pio/
+test/host/out/
+test/device/out/
+__pycache__/
+*.pyc
+
+# Private or not ours to publish
+backup/
+*.bin
+documentation.md
+.env*
+.claude/
+
+# Raw recordings and film, too big for a repository. tools/samples.py turns them into site/sounds
+sanples/
+
+.DS_Store
+.vscode/
